@@ -1,0 +1,10 @@
+.git/
+.vscode/
+bin/
+*.log
+*.tmp
+.DS_Store
+
+# Local env files should not be baked into images
+.env
+.env.*
